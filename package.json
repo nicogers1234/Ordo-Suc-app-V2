@@ -1,0 +1,11 @@
+# ─────────────────────────────────────────────────────────────
+# Variables d'environnement OrdoSUC — À configurer dans Vercel
+# NE JAMAIS committer le fichier .env réel dans Git
+# ─────────────────────────────────────────────────────────────
+
+# Clé API Anthropic (obtenez-la sur console.anthropic.com)
+ANTHROPIC_API_KEY=sk-ant-xxxxxxxxxxxxxxxxxxxxx
+
+# Liste des comptes prescripteurs au format JSON
+# Chaque compte : login, password, nom, prenom, rpps, specialite, adresse, ville
+PRESCRIPTEURS=[{"login":"dr.martin","password":"MotDePasse123!","nom":"Martin","prenom":"Jean","rpps":"10003456789","specialite":"Gastro-entérologue","adresse":"12 rue de la Paix","ville":"Toulouse"},{"login":"dr.benali","password":"AutreMotDePasse!","nom":"Benali","prenom":"Sonia","rpps":"10009876543","specialite":"Médecin généraliste","adresse":"5 avenue des Fleurs","ville":"Montauban"}]
